@@ -48,3 +48,17 @@ folders = [
 
 for folder in folders:
     folder.mkdir(parents=True, exist_ok=True)
+
+
+BASE_URL = "https://www.zomato.com/ncr"
+
+SCROLL_COUNT = 15
+WAIT_TIME = 3
+
+LOCATIONS = [
+    "ghaziabad",
+    "gurgaon",
+    "noida",
+    "greater-noida",
+    "faridabad",
+]

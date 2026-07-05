@@ -1,19 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
 # Virtual Environment
 venv/
-
-# Python Cache
-__pycache__/
-*.pyc
-
-# Environment Variables
 .env
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Data Files (optional)
-data/raw/*.csv
-data/cleaned/*.csv
+# VS Code
+.vscode/
 
 # Logs
+logs/
 *.log
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Power BI Cache
+*.pbix.autorecover
+
+# Temporary Files
+*.tmp
+*.bak
+
+data/raw/restaurants_batch_*.csv

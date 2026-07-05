@@ -1,15 +1,18 @@
 import logging
+
 from config import LOGS_DIR
 
-# Log file path
-LOG_FILE = LOGS_DIR / "project.log"
 
-# Logger configuration
+LOG_FILE = LOGS_DIR / "scraper.log"
+
+
 logging.basicConfig(
-    filename=LOG_FILE,
     level=logging.INFO,
     format="%(asctime)s | %(levelname)s | %(message)s",
+    handlers=[
+        logging.FileHandler(LOG_FILE, encoding="utf-8"),
+        logging.StreamHandler()
+    ]
 )
 
-# Create logger object
 logger = logging.getLogger(__name__)
