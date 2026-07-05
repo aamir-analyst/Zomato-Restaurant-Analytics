@@ -1,29 +1,49 @@
 # 🍽️ Zomato Restaurant Analytics Dashboard
 
-An end-to-end **Data Analytics Project** that collects restaurant data from **Zomato** using Selenium, processes it with **Python & Pandas**, stores it in **MySQL**, and visualizes business insights through an **interactive Power BI dashboard**.
+An End-to-End **Data Analytics Project** that collects restaurant data from **Zomato** using Selenium, cleans and transforms it with **Python & Pandas**, stores it in **MySQL**, and visualizes business insights using an **interactive Power BI Dashboard**.
 
 ---
 
 ## 📌 Project Overview
 
-This project demonstrates the complete Data Analytics workflow from data collection to business visualization.
+This project demonstrates the complete Data Analytics workflow, from web scraping to interactive business intelligence dashboards.
 
-### Workflow
+### 🔄 Workflow
 
-- 🌐 Web Scraping using Selenium
-- 🧹 Data Cleaning using Pandas
-- 📊 Exploratory Data Analysis (EDA)
-- 🗄️ Data Storage using MySQL
-- 📈 Interactive Dashboard using Power BI
-
-The dashboard provides valuable insights into restaurant ratings, city-wise restaurant distribution, and top-rated restaurants.
+```
+Zomato Website
+      │
+      ▼
+Selenium Web Scraping
+      │
+      ▼
+Restaurant Links
+      │
+      ▼
+Restaurant Details Scraping
+      │
+      ▼
+Raw CSV Dataset
+      │
+      ▼
+Data Cleaning (Pandas)
+      │
+      ▼
+Exploratory Data Analysis (EDA)
+      │
+      ▼
+MySQL Database
+      │
+      ▼
+Power BI Dashboard
+```
 
 ---
 
 # 🚀 Tech Stack
 
 | Category | Technology |
-|------------|------------|
+|----------|------------|
 | Programming Language | Python |
 | Web Scraping | Selenium |
 | Data Processing | Pandas, NumPy |
@@ -33,41 +53,9 @@ The dashboard provides valuable insights into restaurant ratings, city-wise rest
 
 ---
 
-# 🔄 Project Workflow
-
-```text
-Zomato Website
-        │
-        ▼
- Selenium Web Scraping
-        │
-        ▼
-Restaurant Links
-        │
-        ▼
-Restaurant Details Scraping
-        │
-        ▼
-Raw Dataset (CSV)
-        │
-        ▼
-Data Cleaning (Pandas)
-        │
-        ▼
-Exploratory Data Analysis
-        │
-        ▼
-MySQL Database
-        │
-        ▼
-Power BI Dashboard
-```
-
----
-
 # 📂 Project Structure
 
-```text
+```
 Zomato-Restaurant-Analytics/
 │
 ├── dashboards/
@@ -78,9 +66,13 @@ Zomato-Restaurant-Analytics/
 │   └── cleaned/
 │
 ├── images/
-│   └── dashboard.png
+│   ├── dashboard.png
+│   ├── zomato_page.png
+│   └── ...
 │
-├── reports/
+├── logs/
+│
+├── notebooks/
 │
 ├── scripts/
 │   ├── links_scraper.py
@@ -103,7 +95,7 @@ Zomato-Restaurant-Analytics/
 
 # 📊 Dashboard Preview
 
-> Interactive Power BI Dashboard
+> Power BI Dashboard
 
 ![Dashboard](images/dashboard.png)
 
@@ -112,7 +104,7 @@ Zomato-Restaurant-Analytics/
 # 📈 Dataset Summary
 
 | Metric | Value |
-|--------|------:|
+|--------|-------:|
 | Total Restaurants | 4,369 |
 | Cities Covered | 3 |
 | Average Rating | 3.98 |
@@ -123,12 +115,12 @@ Zomato-Restaurant-Analytics/
 
 # ✨ Dashboard Features
 
-- ⭐ Total Restaurants KPI
+- 📊 Total Restaurants KPI
 - ⭐ Average Rating KPI
-- ⭐ Highest Rating KPI
-- ⭐ Lowest Rating KPI
-- 📍 Restaurant Count by City
-- 📊 Average Rating by City
+- 📈 Highest Rating KPI
+- 📉 Lowest Rating KPI
+- 🏙️ Restaurant Count by City
+- ⭐ Average Rating by City
 - 🏆 Top Rated Restaurants
 - 🗺️ Interactive City Map
 - 📋 Restaurant Details Table
@@ -145,9 +137,9 @@ Zomato-Restaurant-Analytics/
 - SQL
 - MySQL
 - ETL Pipeline
-- Dashboard Development
 - Data Visualization
 - Business Intelligence
+- Power BI Dashboard Development
 - Git & GitHub
 
 ---
@@ -160,7 +152,7 @@ Clone the repository
 git clone https://github.com/aamir-analyst/Zomato-Restaurant-Analytics.git
 ```
 
-Navigate to the project
+Move into the project
 
 ```bash
 cd Zomato-Restaurant-Analytics
@@ -212,43 +204,41 @@ python scripts/eda.py
 python scripts/load_to_mysql.py
 ```
 
-### 7. Open Dashboard
+### 7. Open Power BI Dashboard
 
-Open the Power BI dashboard:
-
-```text
-dashboards/zomato_dashboard.pbix
+```
+dashboards/zomato.pbix
 ```
 
 ---
 
 # 📌 Key Insights
 
-- Ghaziabad has the highest number of restaurants in the current dataset.
-- Average restaurant rating is approximately **3.98**.
+- Ghaziabad contains the highest number of restaurants in the dataset.
+- The average restaurant rating is approximately **3.98**.
 - Most restaurants have ratings between **3.5 and 4.5**.
-- Power BI dashboard enables interactive city-wise restaurant analysis.
-- KPIs help identify restaurant performance at a glance.
+- The dashboard enables interactive city-wise restaurant analysis.
+- KPIs provide a quick overview of restaurant performance.
 
 ---
 
-# 📈 Future Improvements
+# 🔮 Future Improvements
 
 - Add more NCR cities
 - Cuisine-wise analytics
 - Cost for Two analysis
 - Delivery Time analysis
-- Scheduled automated scraping
-- Deploy dashboard using Power BI Service
+- Automated scheduled scraping
+- Deploy dashboard to Power BI Service
 - Build a Streamlit web application
 
 ---
 
-# 📷 Screenshots
+# 📷 Additional Screenshots
 
-| Dashboard |
-|-----------|
-| ![](images/dashboard.png) |
+### Zomato Scraping Page
+
+![Zomato](images/zomato_page.png)
 
 ---
 
@@ -258,11 +248,11 @@ dashboards/zomato_dashboard.pbix
 
 **B.Sc. Data Science & Artificial Intelligence**
 
-📧 GitHub
+### GitHub
 
 https://github.com/aamir-analyst
 
-💼 LinkedIn
+### LinkedIn
 
 https://www.linkedin.com/in/aamir-53635738b/
 
@@ -272,27 +262,41 @@ https://www.linkedin.com/in/aamir-53635738b/
 
 Contributions, suggestions, and improvements are welcome.
 
-If you'd like to improve this project:
+To contribute:
 
-1. Fork the repository
-2. Create a new branch
-3. Commit your changes
-4. Submit a Pull Request
+1. Fork this repository.
+2. Create a new branch.
+3. Commit your changes.
+4. Push the branch.
+5. Create a Pull Request.
 
 ---
 
 # 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License**.
 
 ---
 
-## ⭐ Support
+# ⭐ Support
 
-If you found this project useful, please consider giving it a **⭐ Star** on GitHub.
+If you found this project useful, please consider giving it a **Star ⭐** on GitHub.
 
 It helps support the project and motivates future improvements.
 
 ---
 
-**Made with ❤️ using Python, Selenium, MySQL & Power BI**
+## 🚀 Built With
+
+- Python
+- Selenium
+- Pandas
+- NumPy
+- MySQL
+- Power BI
+- Git
+- GitHub
+
+---
+
+**Made with ❤️ by Aamir**
