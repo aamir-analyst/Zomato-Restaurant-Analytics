@@ -1,16 +1,16 @@
 # 🍽️ Zomato Restaurant Analytics Dashboard
 
-An End-to-End **Data Analytics Project** that collects restaurant data from **Zomato** using Selenium, cleans and transforms it with **Python & Pandas**, stores it in **MySQL**, and visualizes business insights using an **interactive Power BI Dashboard**.
+An end-to-end **Data Analytics Project** that collects restaurant data from **Zomato** using **Selenium**, processes it with **Python & Pandas**, stores it in **MySQL**, and visualizes business insights using an **interactive Power BI Dashboard**.
 
 ---
 
 ## 📌 Project Overview
 
-This project demonstrates the complete Data Analytics workflow, from web scraping to interactive business intelligence dashboards.
+This project demonstrates a complete Data Analytics pipeline, from web scraping to dashboard visualization.
 
-### 🔄 Workflow
+### Workflow
 
-```
+```text
 Zomato Website
       │
       ▼
@@ -43,7 +43,7 @@ Power BI Dashboard
 # 🚀 Tech Stack
 
 | Category | Technology |
-|----------|------------|
+|-----------|------------|
 | Programming Language | Python |
 | Web Scraping | Selenium |
 | Data Processing | Pandas, NumPy |
@@ -55,7 +55,7 @@ Power BI Dashboard
 
 # 📂 Project Structure
 
-```
+```text
 Zomato-Restaurant-Analytics/
 │
 ├── dashboards/
@@ -67,11 +67,9 @@ Zomato-Restaurant-Analytics/
 │
 ├── images/
 │   ├── dashboard.png
-│   ├── zomato_page.png
-│   └── ...
+│   └── zomato_page.png
 │
 ├── logs/
-│
 ├── notebooks/
 │
 ├── scripts/
@@ -81,7 +79,6 @@ Zomato-Restaurant-Analytics/
 │   ├── cleaning.py
 │   ├── eda.py
 │   ├── load_to_mysql.py
-│   └── ...
 │
 ├── sql/
 │   └── queries.sql
@@ -95,7 +92,7 @@ Zomato-Restaurant-Analytics/
 
 # 📊 Dashboard Preview
 
-> Power BI Dashboard
+> Interactive Power BI Dashboard
 
 ![Dashboard](images/dashboard.png)
 
@@ -104,7 +101,7 @@ Zomato-Restaurant-Analytics/
 # 📈 Dataset Summary
 
 | Metric | Value |
-|--------|-------:|
+|---------|------:|
 | Total Restaurants | 4,369 |
 | Cities Covered | 3 |
 | Average Rating | 3.98 |
@@ -130,16 +127,15 @@ Zomato-Restaurant-Analytics/
 
 # 💡 Skills Demonstrated
 
-- Web Scraping
-- Python Automation
+- Python Programming
+- Selenium Web Scraping
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
-- SQL
-- MySQL
+- Pandas & NumPy
+- SQL & MySQL
 - ETL Pipeline
-- Data Visualization
-- Business Intelligence
 - Power BI Dashboard Development
+- Data Visualization
 - Git & GitHub
 
 ---
@@ -152,13 +148,13 @@ Clone the repository
 git clone https://github.com/aamir-analyst/Zomato-Restaurant-Analytics.git
 ```
 
-Move into the project
+Navigate to the project
 
 ```bash
 cd Zomato-Restaurant-Analytics
 ```
 
-Install required packages
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -166,79 +162,83 @@ pip install -r requirements.txt
 
 ---
 
-# ▶️ How to Run
+# ▶️ Run the Project
 
-### 1. Scrape Restaurant Links
+### 1️⃣ Scrape Restaurant Links
 
 ```bash
 python scripts/links_scraper.py
 ```
 
-### 2. Scrape Restaurant Details
+### 2️⃣ Scrape Restaurant Details
 
 ```bash
 python scripts/details_scraper.py
 ```
 
-### 3. Merge Batch Files
+### 3️⃣ Merge Batch Files
 
 ```bash
 python scripts/merge_batches.py
 ```
 
-### 4. Clean Dataset
+### 4️⃣ Clean Dataset
 
 ```bash
 python scripts/cleaning.py
 ```
 
-### 5. Perform Exploratory Data Analysis
+### 5️⃣ Perform EDA
 
 ```bash
 python scripts/eda.py
 ```
 
-### 6. Load Data into MySQL
+### 6️⃣ Load Data into MySQL
 
 ```bash
 python scripts/load_to_mysql.py
 ```
 
-### 7. Open Power BI Dashboard
+### 7️⃣ Open Power BI Dashboard
 
 ```
-dashboards/zomato.pbix
+dashboards/zomato_dashboard.pbix
 ```
 
 ---
 
 # 📌 Key Insights
 
-- Ghaziabad contains the highest number of restaurants in the dataset.
-- The average restaurant rating is approximately **3.98**.
+- Ghaziabad has the highest number of restaurants in the dataset.
+- Average restaurant rating is approximately **3.98**.
 - Most restaurants have ratings between **3.5 and 4.5**.
-- The dashboard enables interactive city-wise restaurant analysis.
-- KPIs provide a quick overview of restaurant performance.
+- Interactive Power BI dashboard enables city-wise restaurant analysis.
+- KPIs provide quick business insights.
+
+---
+
+# 📷 Additional Screenshots
+
+## Dashboard
+
+![Dashboard](images/dashboard.png)
+
+## Zomato Scraping Page
+
+![Zomato Scraping](images/zomato_page.png)
 
 ---
 
 # 🔮 Future Improvements
 
 - Add more NCR cities
-- Cuisine-wise analytics
-- Cost for Two analysis
-- Delivery Time analysis
-- Automated scheduled scraping
-- Deploy dashboard to Power BI Service
-- Build a Streamlit web application
-
----
-
-# 📷 Additional Screenshots
-
-### Zomato Scraping Page
-
-![Zomato](images/zomato_page.png)
+- Cuisine-wise Analytics
+- Cost for Two Analysis
+- Delivery Time Analysis
+- Automated Daily Scraping
+- Power BI Service Deployment
+- Streamlit Web Application
 
 ---
 
@@ -260,15 +260,13 @@ https://www.linkedin.com/in/aamir-53635738b/
 
 # 🤝 Contributing
 
-Contributions, suggestions, and improvements are welcome.
-
-To contribute:
+Contributions are welcome!
 
 1. Fork this repository.
-2. Create a new branch.
+2. Create a feature branch.
 3. Commit your changes.
 4. Push the branch.
-5. Create a Pull Request.
+5. Open a Pull Request.
 
 ---
 
@@ -280,9 +278,7 @@ This project is licensed under the **MIT License**.
 
 # ⭐ Support
 
-If you found this project useful, please consider giving it a **Star ⭐** on GitHub.
-
-It helps support the project and motivates future improvements.
+If you found this project helpful, consider giving it a **⭐ Star** on GitHub.
 
 ---
 
